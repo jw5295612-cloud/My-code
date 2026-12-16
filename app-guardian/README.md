@@ -28,8 +28,8 @@ reads what Android already records about the app:
    ```
 4. Get this folder onto the phone and run setup:
    ```bash
-   pkg install git && git clone https://github.com/jw5295612-cloud/my-code && cd my-code/app-guardian
-   guardian() { bash ./guardian.sh "$@"; }   # or run setup.sh below, which installs the command
+   pkg install git && git clone -b ccr-3c3bb0ed-eqr3qr https://github.com/jw5295612-cloud/my-code && cd my-code/app-guardian
+   # (private repo: git asks for your GitHub username + a personal access token)
    bash guardian.sh connect
    bash guardian.sh find  partofappname       # get the exact package name
    ```
